@@ -1,0 +1,2 @@
+image aria-labels: ["预览图片 登录页截图.png","删除图片 登录页截图.png","预览图片 登录页截图.png","删除图片 登录页截图.png"]
+variable tooltips: ["插入 {{issue.title}}","插入 {{project}}","插入 {{workflow}}","插入 {{node}}","插入 {{status}}","插入 {{url}}","插入 {{input}}","插入 {{result}}","插入 {{error}}","插入 {{ai.summary}}","插入 {{ai.title}}","插入 {{ai.body}}"]

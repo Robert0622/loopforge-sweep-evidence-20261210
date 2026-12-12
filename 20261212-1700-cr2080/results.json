@@ -1,0 +1,62 @@
+[
+  {
+    "name": "EN shared list renders platform rule in English",
+    "ok": true,
+    "detail": "[{\"id\":\"public-engineering\",\"name\":\"Engineering and verification rules\"}]"
+  },
+  {
+    "name": "EN search matches translated platform rule",
+    "ok": true,
+    "detail": "[{\"id\":\"public-engineering\",\"name\":\"Engineering and verification rules\"}]"
+  },
+  {
+    "name": "EN rule detail title translated",
+    "ok": true,
+    "detail": "Capability assets · Rules\nEngineering and verification rules\nEngineering and verification rules\nFrom Platform\n\nNo description\n\nRead-only · usable in this projec"
+  },
+  {
+    "name": "EN project copy keeps saved Chinese name",
+    "ok": true,
+    "detail": "[{\"id\":\"public-engineering-welcome\",\"name\":\"工程与验证约束\"},{\"id\":\"public-engineering-custom\",\"name\":\"我们的工程约束\"}]"
+  },
+  {
+    "name": "EN user-renamed rule keeps its name",
+    "ok": true,
+    "detail": "[{\"id\":\"public-engineering-welcome\",\"name\":\"工程与验证约束\"},{\"id\":\"public-engineering-custom\",\"name\":\"我们的工程约束\"}]"
+  },
+  {
+    "name": "EN role editor shows platform rule in English",
+    "ok": true,
+    "detail": "{\"public-engineering\":\"Engineering and verification rules\",\"public-engineering-welcome\":\"工程与验证约束\",\"public-engineering-custom\":\"我们的工程约束\"}"
+  },
+  {
+    "name": "EN role editor project copies keep saved names",
+    "ok": true,
+    "detail": "{\"public-engineering\":\"Engineering and verification rules\",\"public-engineering-welcome\":\"工程与验证约束\",\"public-engineering-custom\":\"我们的工程约束\"}"
+  },
+  {
+    "name": "EN session had no JS errors / 5xx",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "ZH shared list still shows Chinese name",
+    "ok": true,
+    "detail": "[{\"id\":\"public-engineering\",\"name\":\"工程与验证约束\"}]"
+  },
+  {
+    "name": "ZH project copies unchanged",
+    "ok": true,
+    "detail": "[{\"id\":\"public-engineering-welcome\",\"name\":\"工程与验证约束\"},{\"id\":\"public-engineering-custom\",\"name\":\"我们的工程约束\"}]"
+  },
+  {
+    "name": "ZH role editor unchanged",
+    "ok": true,
+    "detail": "工程与验证约束\npublic-engineering · 共享\n工程与验证约束\npublic-engineering-welcome\n我们的工程约束\npublic-engineering-custom"
+  },
+  {
+    "name": "ZH session had no JS errors / 5xx",
+    "ok": true,
+    "detail": ""
+  }
+]

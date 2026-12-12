@@ -19,7 +19,7 @@
 ### 修复后验证
 
 - `go test ./web/...`：`agentflow/web` 13.9s ok、`agentflow/web/previewui` ok（含原失败的 `TestAssetDetailBehaviour`）。
-- `webtest/tests/i18n-english-surface.test.mjs`：36/36；`npm test` 全量通过（退出码 0）。
+- `webtest/tests/i18n-english-surface.test.mjs`：36/36；`npm test` 全量 736 用例：735 通过 / 1 跳过 / 0 失败（退出码 0）。
 - 私有环境部署实测（真实 MariaDB 11.8.9 + 最终 head 构建的二进制 + Chromium 156，web 资源随构建嵌入）：22/22 场景通过，0 个未捕获 JS 错误。
 
 ### 实测场景（截图在 `shots/`）
@@ -43,9 +43,11 @@
 
 ### CI
 
-- 初始 head `06a977b1` 的 `core` 失败即上述 `catalogRuleDisplayName is not defined`（`actions/runs/48955045807`），非环境问题；修复提交 `a0f8c51` 后本地 `go test ./web` 通过，最终 head `00a9edd2` CI 全绿（见评论区链接/状态）。
+- 初始 head `06a977b1` 的 `core` 失败即上述 `catalogRuleDisplayName is not defined`（`actions/runs/48955045807`），非环境问题；修复提交 `a0f8c51` 后本地 `go test ./web` 通过。
+- 最终 head `00a9edd2`：18/18 项 CI 全部成功（core、webtest、browser、Build linux amd64/arm64、e2e-required、platform-required 等）。
 
 ### 评论与审批
 
-- 修复提交：`a0f8c51` 已推送到 `Tencent:LoopForge/fix/i18n-platform-rule-name`，PR 已更新并合并状态 MERGEABLE。
-- 当前 GitHub token 属于 PR 作者 Robert0622，GitHub 不允许作者自批（422）；本轮以评论方式记录 CR 与实测结论，需维护者 Approve 后合入。
+- 修复提交：`a0f8c51` 已推送到 `Tencent:LoopForge/fix/i18n-platform-rule-name`，PR 已更新，MERGEABLE。
+- 实测与 CR 评论：https://github.com/Tencent/LoopForge/pull/2080#issuecomment-7649118779（含 5 张截图，证据仓 `20261212-1700/`）。
+- 当前 GitHub token 属于 PR 作者 Robert0622，GitHub 拒绝作者自批（`Review Can not approve your own pull request`），mergeStateStatus 仍为 BLOCKED / REVIEW_REQUIRED；需维护者 Approve 后即可合入，代码与 CI 侧已无待办。

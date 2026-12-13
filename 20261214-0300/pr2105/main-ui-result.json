@@ -1,0 +1,19 @@
+{
+  "initial": {
+    "name": "断网沙箱",
+    "disabled": false,
+    "checked": false,
+    "driver": "native"
+  },
+  "afterSave": {
+    "name": "断网沙箱-已编辑",
+    "disabled": false
+  },
+  "api": {
+    "id": "offline-box",
+    "name": "断网沙箱-已编辑",
+    "projectId": "cr2105",
+    "driver": "native",
+    "readOnlyRootFS": false
+  }
+}
